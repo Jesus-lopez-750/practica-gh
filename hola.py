@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Programa de bienvenida para la practica de Git y GitHub CLI."""
 
 
@@ -12,6 +13,7 @@ def main() -> None:
         print("No has escrito ningun nombre.")
         return
     print(saludar(nombre))
+    print("Recuerda: cada cambio, un commit.")
 
 
 if __name__ == "__main__":
